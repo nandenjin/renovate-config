@@ -20,6 +20,11 @@
       "matchDepNames": ["node"],
       "rangeStrategy": "replace",
       "automerge": false
+    },
+    {
+      "description": "Vike extensions (e.g. vike-vue) require a minimum Vike version, so update them together",
+      "matchPackageNames": ["vike", "vike-*", "@vikejs/*"],
+      "groupName": "vike"
     }
   ]
 }
